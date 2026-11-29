@@ -1,0 +1,9 @@
+{
+  "name": "codefilm-three-kit",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "puppeteer-core": "25.19.0",
+    "three": "0.187.0"
+  }
+}
