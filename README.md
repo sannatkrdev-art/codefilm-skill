@@ -1,6 +1,6 @@
-![Basic prompt vs codefilm](assets/demo.gif)
-
 # codefilm
+
+<p align="center"><img src="assets/demo.gif" alt="Basic prompt vs codefilm" width="480"></p>
 
 A Claude Code skill that turns one prompt into a short animated film made only from code, and gives you an MP4.
 
@@ -21,7 +21,7 @@ shaders, or Blender driven by Python, and a small synthesiser for the sound.
 
 ## Install
 ```bash
-git clone <this repo> ~/.claude/skills/codefilm
+git clone https://github.com/sannatkrdev-art/codefilm-skill.git ~/.claude/skills/codefilm
 ```
 ```bash
 ~/.claude/skills/codefilm/scripts/setup.sh
