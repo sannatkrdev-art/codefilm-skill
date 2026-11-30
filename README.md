@@ -55,3 +55,7 @@ any length and frame rate, and `--calibrate` replaces these numbers with ones me
   hill example shot) and tools (encode, animatic, sheet, quality frames, score).
 - `examples/keeper/`: a finished 14 s film, "The Keeper", in both engines, with its bible and notes.
 - `scripts/`: `setup.sh`, `estimate.py`, `new_project.sh`, `review.py`.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
